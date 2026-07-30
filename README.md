@@ -15,7 +15,7 @@ mean-reverts within hours, while a single round trip needs over a hundred hours 
 
 So the rule the signal invites loses 9–15% a year, and the rule that barely trades makes 2.7–5.4%.
 
-[![Cumulative net return by decision rule](https://raw.githubusercontent.com/DavidAyusoPita/funding-carry-analysis/master/figures/strategies.png)](https://github.com/DavidAyusoPita/funding-carry-analysis)
+[![Cumulative net return by decision rule](https://raw.githubusercontent.com/DavidAyusoPita/funding-carry-analysis/main/figures/strategies.png)](https://github.com/DavidAyusoPita/funding-carry-analysis)
 
 The write-up states its cost assumptions, tests them across four execution profiles, and is
 explicit about what the analysis does **not** capture — liquidation risk above all.
