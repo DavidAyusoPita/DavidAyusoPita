@@ -20,6 +20,10 @@ So the rule the signal invites loses 9–15% a year, and the rule that barely tr
 The write-up states its cost assumptions, tests them across four execution profiles, and is
 explicit about what the analysis does **not** capture — liquidation risk above all.
 
+Behind the analysis sits a live implementation of the same strategy: an automated cross-venue
+system that sizes, opens and monitors both legs, with its own margin and liquidation controls.
+That system is private; the published analysis uses public data only.
+
 ### Tools
 
 `Python` (pandas, numpy, matplotlib) · `SQL` · `Excel` modelling · `Git` · `Linux` · `QGIS`
